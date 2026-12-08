@@ -1,0 +1,117 @@
+.menu{
+    background-color: brown;
+}
+.menu ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.menu ul li a{
+    display: block;
+    padding: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+.h-titer{
+  
+    text-align: left;
+}
+.h-titer h1{
+    font-size: 26px;
+    margin: 0;
+}
+.h-titer p{
+    font-size: 18px;
+    margin: 0;
+}
+/* ទូរស័ព្ទ៖ រូបនៅឆ្វេង អក្សរនៅស្ដាំ */
+.item-box{
+    height: 150px;
+    padding: 1px;
+}
+.item-box .box{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 2px;
+ 
+}
+.item-box .box .img{
+    width: 45%;
+    height: 100%;
+}
+.item-box .box .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.item-box .box .text{
+    width: 55%;
+    height: 100%;
+    position: relative;
+    background-color: rgb(236, 236, 240);
+}
+.item-box .box .text h1{
+    font-size: 20px;
+    margin: 0;
+}
+.item-box .box .text p{
+    font-size: 13px;
+    margin: 0;
+}
+.item-box .box .text .btn-more{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 3px 15px;
+    background-color: rgb(33, 33, 199);
+    color: beige;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* អេក្រង់ធំជាង៖ រូបនៅលើ អក្សរនៅក្រោម */
+@media (min-width: 576px){
+    .menu ul li a{
+        font-size: 15px;
+    }
+    .item-box{
+        height: 320px;
+    }
+    .item-box .box{
+        flex-direction: column;
+    }
+    .item-box .box .img{
+        width: 100%;
+        height: 55%;
+    }
+    .item-box .box .text{
+        width: 100%;
+        height: 45%;
+    }
+}
+@media (min-width: 768px){
+    .h-titer{
+        text-align: center;
+    }
+}
+@media (min-width: 992px){
+    
+}
+@media (min-width: 1200px){
+    .item-box{
+        height: 300px;
+    }
+    .item-box .box .text{
+    height: 55%; 
+}
+.item-box .box .text{
+    height: 45%;
+}
+}
+@media (min-width: 1400px){
+
+}
